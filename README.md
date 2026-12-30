@@ -4,4 +4,4 @@
 
 **לשחק:** https://tsshiran-rgb.github.io/livliv/
 
-אותיות הכתב צוירו מהגופן Gveret Levin (AlefAlefAlef, SIL Open Font License).
+אותיות הכתב צוירו מהגופן דנה יד של AlefAlefAlef.
